@@ -1,0 +1,11 @@
+<meta>
+    <info name="Animações" author="VgZinhoOo Store" description="Resource disponível para download em: https://discord.gg/NjeRXA475g" type="script" version="1.0.0" />
+
+    <script src="VgZinhoOoEdit.lua" type="shared" cache="false"/>
+    <script src="VgZinhoOoC.lua" type="client" cache="false"/>
+    <script src="VgZinhoOoS.lua" type="server" cache="false"/>
+
+    <file src="ifps/*.ifp" />
+    <file src="objs/*.txd" />
+    <file src="objs/*.dff" />
+</meta>
